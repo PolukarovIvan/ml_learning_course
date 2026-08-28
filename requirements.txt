@@ -23,3 +23,6 @@ ipykernel==6.29.5
 
 # гигиена: вырезает выводы ячеек перед коммитом
 nbstripout==0.8.1
+
+# markdown-таблицы из DataFrame (нужен для df.to_markdown())
+tabulate==0.10.0
